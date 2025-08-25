@@ -1,0 +1,7 @@
+{
+  "name": "NutriScan AI",
+  "description": "A dynamic mobile app to track your nutrition and diet. Add food items by scanning nutrition labels with your camera, powered by AI.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}

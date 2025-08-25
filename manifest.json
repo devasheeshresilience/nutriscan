@@ -1,0 +1,22 @@
+
+{
+  "name": "NutriScan AI",
+  "short_name": "NutriScan",
+  "description": "A dynamic mobile app to track your nutrition and diet. Add food items by scanning nutrition labels with your camera, powered by AI.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f9fafb",
+  "theme_color": "#4f46e5",
+  "icons": [
+    {
+      "src": "/icon-192x192.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "/icon-512x512.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ]
+}
